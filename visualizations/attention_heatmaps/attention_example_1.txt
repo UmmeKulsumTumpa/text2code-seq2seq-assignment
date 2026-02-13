@@ -1,0 +1,13 @@
+Example 1
+============================================================
+
+Source (Docstring):
+Prints the stdout to console - if there is any stdout, otherwise does nothing. :param <UNK> print the stdout, even if there is nothing in the buffer (default: <UNK>
+
+Target (Ground Truth):
+def <UNK> <UNK> """ Prints the stdout to console - if there is any stdout, otherwise does nothing. :param <UNK> print the stdout, even if there is nothing in the buffer (default: <UNK> """ if <UNK> or <UNK> <UNK> <UNK> <UNK> + "-" * 100) <UNK> <UNK> + "-" * 100)
+
+Predicted (Generated):
+def <UNK> """ Prints the <UNK> to to check if there is any any otherwise otherwise :param <UNK> <UNK> the the the if there is is if there is in the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>
+
+============================================================

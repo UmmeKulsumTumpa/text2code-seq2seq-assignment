@@ -1,0 +1,13 @@
+Example 3
+============================================================
+
+Source (Docstring):
+Returns an <UNK> class object based on the valid properties passed in.
+
+Target (Ground Truth):
+def <UNK> <UNK> """Returns an <UNK> class object based on the valid properties passed in.""" kwargs = {} for f in <UNK> if <UNK> in <UNK> <UNK> = <UNK> return <UNK>
+
+Predicted (Generated):
+def <UNK> <UNK> """ Returns an class based based on the properties passed passed """ """ <UNK> = <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>
+
+============================================================

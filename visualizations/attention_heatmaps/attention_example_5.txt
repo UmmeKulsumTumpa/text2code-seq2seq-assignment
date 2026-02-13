@@ -1,0 +1,13 @@
+Example 5
+============================================================
+
+Source (Docstring):
+Create a foreign key reference from the local class to the given remote table. Adds column references to the <UNK> class and adds a <UNK>
+
+Target (Ground Truth):
+def <UNK> <UNK> """Create a foreign key reference from the local class to the given remote table. Adds column references to the <UNK> class and adds a <UNK> """ # create pairs of <UNK> key column, primary key column) cols = <UNK> <UNK> for <UNK> in <UNK> # set <UNK> = <UNK> key <UNK> on the local class for col, <UNK> in cols: setattr(cls, "%s_%s" % <UNK> <UNK> col) # add a <UNK> <UNK> <UNK> <UNK> <UNK>
+
+Predicted (Generated):
+def <UNK> <UNK> """Create a Create key key from the local class to the given `dest` <UNK> <UNK> <UNK> <UNK> to class and <UNK> and <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>
+
+============================================================

@@ -1,0 +1,13 @@
+Example 4
+============================================================
+
+Source (Docstring):
+<UNK> any containers associated with <UNK> or associated with the provided <UNK>
+
+Target (Ground Truth):
+def <UNK> <UNK> any containers associated with <UNK> or associated with the provided <UNK> if <UNK> <UNK> the following apps or services: <UNK> <UNK> else: <UNK> all active containers associated with <UNK> if <UNK> specs = <UNK> <UNK> = <UNK> for app_name in <UNK> if app_name in <UNK> repos = set() for spec in <UNK> if <UNK> repos = <UNK> <UNK> else: <UNK> <UNK> <UNK>
+
+Predicted (Generated):
+def <UNK> <UNK> any <UNK> associated associated with with associated with the provided <UNK> """ if <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>
+
+============================================================

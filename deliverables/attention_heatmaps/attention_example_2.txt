@@ -1,0 +1,13 @@
+Example 2
+============================================================
+
+Source (Docstring):
+Sets byte if zero. :param <UNK> current <UNK> :param dest: destination operand.
+
+Target (Ground Truth):
+def <UNK> dest): """ Sets byte if zero. :param <UNK> current <UNK> :param dest: destination <UNK> """ <UNK> <UNK> 1, 0))
+
+Predicted (Generated):
+def <UNK> <UNK> """ Sets <UNK> if <UNK> <UNK> :param <UNK> current <UNK> :param <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>
+
+============================================================
